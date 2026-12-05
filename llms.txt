@@ -1,6 +1,6 @@
 # Jordi y Lumy Magazin Romanesc
 
-> Supermercat a Carrer de Josep Llanza, 2, bajos, Vilanova i la Geltrú. Jordi y Lumy Magazin Romanesc, amb atenció directa i telèfon de contacte.
+> Supermercat a Carrer de Josep Llanza, 2, bajos, , Vilanova i la Geltrú. Jordi y Lumy Magazin Romanesc, amb atenció directa i telèfon de contacte.
 
 Supermercat · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://jordiylumymagazinromanesc.vilanovailageltru.info/) — default
-- [Español](https://jordiylumymagazinromanesc.vilanovailageltru.info/es/)
-- [English](https://jordiylumymagazinromanesc.vilanovailageltru.info/en/)
+- [Català](https://jordi-y-lumy-magazin-romanesc.vilanovailageltru.info/) — default
+- [Español](https://jordi-y-lumy-magazin-romanesc.vilanovailageltru.info/es/)
+- [English](https://jordi-y-lumy-magazin-romanesc.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://jordiylumymagazinromanesc.vilanovailageltru.info
-- Sitemap: https://jordiylumymagazinromanesc.vilanovailageltru.info/sitemap.xml
+- Home: https://jordi-y-lumy-magazin-romanesc.vilanovailageltru.info
+- Sitemap: https://jordi-y-lumy-magazin-romanesc.vilanovailageltru.info/sitemap.xml
